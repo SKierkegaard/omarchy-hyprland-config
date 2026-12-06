@@ -8,6 +8,7 @@ o.bind(v.appMod .. " + D", "Discord", "discord-canary")
 o.bind(v.appMod .. " + F", "File manager", v.fileManager)
 o.bind(v.appMod .. " + R", "Foliate", "flatpak run com.github.johnfactotum.Foliate")
 o.bind(v.appMod .. " + S", "Local Send", "flatpak run org.localsend.localsend_app")
+o.bind(v.appMod .. " + E", "Emacs client", "emacsclient -c -a 'emacs'")
 
 
 -- manage windows

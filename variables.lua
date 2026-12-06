@@ -4,6 +4,6 @@ return {
 
     browser = "zen-browser",
     terminal = "ghostty",
-    fileManager = "flea",
+    fileManager = "folio",
 }
 

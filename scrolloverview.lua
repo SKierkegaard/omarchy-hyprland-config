@@ -5,13 +5,17 @@ hl.config({
     scrolloverview = {
       scale = 0.53,
       gesture_distance = 300,
-      workspace_gap = 0,
+      workspace_gap = 10,
       layout = "vertical",
       wallpaper = 0,
 
       shadow = {
         enabled = true,
-        range = 9
+        range = 9,
+        color = {
+          colors = { "rgba(4c1d9533)", "rgba(2e106533)", "rgba(1e0a3c33)" },
+          angle = 45,
+        }
       }
     }
   }
@@ -94,7 +98,7 @@ end
 
 hl.bind("SUPER + SUPER_L", function ()
   hl.plugin.scrolloverview.overview("toggle")
-end)
+end, {release = true})
 
 hl.define_submap("scrolloverview", function ()
   hl.bind("H", hl.plugin.scrolloverview.navigate("left"))
@@ -124,6 +128,7 @@ hl.define_submap("scrolloverview", function ()
   hl.bind(v.appMod .. " + F", hl.dsp.exec_cmd(v.fileManager))
   hl.bind(v.appMod .. " + R", hl.dsp.exec_cmd("flatpak run com.github.johnfactotum.Foliate"))
   hl.bind(v.appMod .. " + S", hl.dsp.exec_cmd("flatpak run org.localsend.localsend_app"))
+  o.bind(v.appMod .. " + E", "Emacs client", "emacsclient -c -a 'emacs'")
 
   hl.bind(v.winMod .. " + Z", hl.dsp.exec_cmd("hyprctl reload"))
   lastWorkspaceScrollBind = hl.bind("j", create_workspace_at_end)
