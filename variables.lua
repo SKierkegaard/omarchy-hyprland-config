@@ -2,8 +2,8 @@ return {
     appMod = "SUPER + SHIFT",
     winMod = "SUPER + CTRL",
 
-    browser = "zen-browser",
+    browser = "brave-origin",
     terminal = "ghostty",
-    fileManager = "folio",
+    fileManager = "flea",
 }
 

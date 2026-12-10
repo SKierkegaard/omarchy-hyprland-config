@@ -129,6 +129,7 @@ hl.define_submap("scrolloverview", function ()
   hl.bind(v.appMod .. " + R", hl.dsp.exec_cmd("flatpak run com.github.johnfactotum.Foliate"))
   hl.bind(v.appMod .. " + S", hl.dsp.exec_cmd("flatpak run org.localsend.localsend_app"))
   o.bind(v.appMod .. " + E", "Emacs client", "emacsclient -c -a 'emacs'")
+  o.bind(v.winMod .. " + P", "Screenshot", "omarchy-capture-screenshot")
 
   hl.bind(v.winMod .. " + Z", hl.dsp.exec_cmd("hyprctl reload"))
   lastWorkspaceScrollBind = hl.bind("j", create_workspace_at_end)
