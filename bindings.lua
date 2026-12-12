@@ -3,7 +3,7 @@ local v = require("variables")
 -- app bindings
 o.bind(v.appMod .. " + B", "Browser", v.browser)
 o.bind("SUPER + RETURN", "Terminal", v.terminal)
-o.bind(v.appMod .. " + M", "Pear Desktop", "pear-desktop")
+o.bind(v.appMod .. " + M", "Music Player", v.musicPlayer)
 o.bind(v.appMod .. " + D", "Discord", "discord-canary")
 o.bind(v.appMod .. " + F", "File manager", v.fileManager)
 o.bind(v.appMod .. " + R", "Foliate", "flatpak run com.github.johnfactotum.Foliate")

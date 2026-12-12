@@ -5,5 +5,6 @@ return {
     browser = "brave-origin",
     terminal = "ghostty",
     fileManager = "flea",
+    musicPlayer = "ytm-rs",
 }
 

@@ -123,7 +123,7 @@ hl.define_submap("scrolloverview", function ()
 
   hl.bind("SUPER + RETURN", hl.dsp.exec_cmd(v.terminal))
   hl.bind(v.appMod .. " + B", hl.dsp.exec_cmd(v.browser))
-  hl.bind(v.appMod .. " + M", hl.dsp.exec_cmd("pear-desktop"))
+  hl.bind(v.appMod .. " + M", hl.dsp.exec_cmd(v.musicPlayer))
   hl.bind(v.appMod .. " + D", hl.dsp.exec_cmd("discord-canary"))
   hl.bind(v.appMod .. " + F", hl.dsp.exec_cmd(v.fileManager))
   hl.bind(v.appMod .. " + R", hl.dsp.exec_cmd("flatpak run com.github.johnfactotum.Foliate"))
